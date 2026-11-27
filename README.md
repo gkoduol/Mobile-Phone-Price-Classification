@@ -1,5 +1,5 @@
 # Mobile-Phone-Price-Classification 
-Project Overview
+**Project Overview**
 
 This project uses supervised machine learning to determine whether a mobile phone's technical specifications can predict its price range.
 
@@ -7,7 +7,7 @@ Research Question: Can a mobile phone's technical specifications predict its pri
 
 The analysis compares two classification models, Logistic Regression and Decision Tree, to see how accurately they can classify phones into four price categories. The findings may help mobile phone retailers understand which specifications are most closely associated with different price levels.
 
-Dataset
+**Dataset**
 
 The dataset comes from Kaggle's Mobile Price Classification.
 
@@ -29,7 +29,7 @@ Target Categories:
 
 The features include battery capacity, RAM, internal memory, processor specifications, camera megapixels, pixel resolution, phone weight, and connectivity features such as Bluetooth, Wi-Fi, and 4G support.
 
-Methods
+**Methods**
 
 The dataset was explored and prepared using Python. The analysis included checking for missing values and duplicates, reviewing category distributions, comparing feature averages, and examining correlations.
 
@@ -50,7 +50,7 @@ Both models were evaluated using accuracy, classification reports, and confusion
 
 Logistic Regression performed better on the testing data, correctly classifying 386 out of 400 phones.
 
-Key Findings
+**Key Findings**
 
 RAM was the most important feature in both models.
 
@@ -62,7 +62,7 @@ Logistic Regression performed better than Decision Tree on the test set.
 
 Some incorrect predictions occurred because phone specifications overlapped across price categories.
 
-Tools and Libraries
+**Tools and Libraries**
 
 Python
 
@@ -76,13 +76,13 @@ Seaborn
 
 Scikit-learn
 
-Repository Contents
+**Repository Contents**
 
 train.csv: Dataset used for the analysis.
 
 mobile_price_classification.ipynb: Python notebook containing data exploration, preprocessing, model training, evaluation, and visualizations.
 
-Conclusion
+**Conclusion**
 
 The results suggest that mobile phone specifications can predict price categories with high accuracy on this dataset. Logistic Regression achieved 96.5% testing accuracy, with RAM being the strongest predictor in both models.
 
